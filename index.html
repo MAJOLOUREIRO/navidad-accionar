@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Felices Fiestas de Accion-AR</title>
+<meta name="claude:search" content="Tarjeta de Navidad y Año Nuevo 2027. Al tocar una superficie de agua quieta, las ondas se abren y muestran un jardín serrano de verano con un árbol de Navidad natural, regalos y una jarra de agua fresca con limón, junto al saludo. Aspecto fotográfico, a pleno sol.">
+<meta name="robots" content="noindex"><meta name="description" content="Hay una tarjeta para ustedes. Toquen el agua para abrirla."><link rel="canonical" href="https://majoloureiro.github.io/navidad-accionar/"><meta property="og:type" content="website"><meta property="og:locale" content="es_AR"><meta property="og:site_name" content="Accion-AR"><meta property="og:title" content="Felices Fiestas de Accion-AR"><meta property="og:description" content="Hay una tarjeta para ustedes. Toquen el agua para abrirla."><meta property="og:url" content="https://majoloureiro.github.io/navidad-accionar/"><meta property="og:image" content="https://majoloureiro.github.io/navidad-accionar/vista.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Logo de Accion-AR sobre agua cristalina y un jardín con árbol de Navidad"><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Lexend;font-weight:400;font-display:block;src:url(deb3728b.woff2) format('woff2')}@font-face{font-family:Lexend;font-weight:700;font-display:block;src:url(6bae9737.woff2) format('woff2')}
+:root{color-scheme:light;--W:max(100vw,46svh);--o:clamp(0px,calc(var(--W)*1.34 - 67svh),calc(var(--W)*.2))}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#5fb9ee}
+body{color:#fff;font:400 clamp(14px,2svh,18px)/1.42 Lexend,system-ui,sans-serif}
+#agua{position:fixed;inset:0;width:100%;height:100%;display:block;cursor:pointer;touch-action:manipulation}
+#foto{position:fixed;left:50%;bottom:calc(var(--o)*-1);width:var(--W);translate:-50% 0;display:block;visibility:hidden}
+.plano #foto{visibility:visible}.plano #agua{opacity:0;pointer-events:none}
+.plano #texagua{display:block;position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;pointer-events:none;clip-path:inset(0);transition:opacity 1.2s}.plano.open #texagua{opacity:0}.plano #tapa,.plano #abrir{z-index:2}.plano #tapa img{filter:drop-shadow(0 0 9px #fff) drop-shadow(0 0 9px #fff)}.plano #nombre{font-weight:700;text-shadow:0 0 8px #fff,0 0 8px #fff}
+#mesa{position:fixed;inset:auto 0 0;height:min(12.5svh,96px);background:linear-gradient(#fff0,#fffdf9d0 50%,#fffdf9f2);opacity:0;transition:opacity 1.6s 2.8s;pointer-events:none}
+.open #mesa{opacity:1}
+#tapa{position:fixed;left:50%;top:40%;translate:-50% -50%;width:min(74vw,440px);text-align:center;color:#2f3133;pointer-events:none;opacity:0}
+.plano #tapa{opacity:1}.open #tapa{opacity:0}#tapa img{width:100%;display:block}#nombre{font-size:clamp(20px,5.2vw,28px)}
+button{font:700 16px/1.2 Lexend,system-ui,sans-serif;border:0;border-radius:999px;min-height:48px;padding:12px 28px;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#abrir{position:fixed;left:50%;bottom:calc(9svh + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#fff;color:#0a5c93;box-shadow:0 8px 26px #0a4a7a55;white-space:nowrap;transition:opacity .3s}
+.open #abrir{visibility:hidden;opacity:0}
+.txt{opacity:0;visibility:hidden;transition:opacity .3s}
+.open .txt{opacity:1;visibility:visible;transition:opacity 1.6s 3s}
+#saludo{position:fixed;inset:0 0 auto;padding:max(3.4svh,16px) max(7vw,26px) 0;text-align:center;pointer-events:none;text-shadow:0 1px 8px #0b4a9a80}
+h1{font-weight:700;font-size:clamp(27px,min(8.4vw,4.7svh),52px);line-height:1.12;margin:0 0 1.4svh;letter-spacing:-.02em;text-wrap:balance}
+#saludo p{margin:0 auto .9svh;max-width:34em;text-wrap:balance}
+#para{font-weight:700;font-size:1.2em;color:#ffe98a;overflow-wrap:anywhere}
+#firma{position:fixed;inset:auto 0 0;padding:0 24px calc(max(2.2svh,14px) + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;pointer-events:none}
+#firma img{width:clamp(160px,44vw,220px);height:auto;display:block}
+#cerrar{position:absolute;width:1px;height:1px;min-height:0;padding:0;overflow:hidden;clip-path:inset(50%)}
+#cerrar:focus-visible{width:auto;height:auto;clip-path:none;padding:10px 18px;top:10px;right:10px;z-index:3}
+@media(max-height:700px) and (max-width:700px){h1{font-size:min(5.6vw,26px);margin-bottom:5px;white-space:nowrap;letter-spacing:-.03em}body{font-size:13px;line-height:1.36}#saludo{padding:14px 22px 0}#saludo p{margin-bottom:5px}#firma img{width:168px}}
+@media(min-aspect-ratio:1/1){body.plano{background:#fbfeff}
+:root{--W:74svh;--o:0px}#foto{left:0;translate:0}#mesa{display:none}
+#saludo,#firma{left:calc(74svh + 3vw);right:5vw;padding:0;text-align:left;justify-content:flex-start;text-shadow:none}
+#saludo{top:auto;bottom:46svh;color:#2f3133}#firma{bottom:25svh}h1{color:#0a5c93}#para{color:#0a5c93}
+h1{font-size:clamp(32px,3.9vw,58px);margin-bottom:2.6svh}#saludo p{margin:0 0 1.4svh;font-size:clamp(16px,1.4vw,20px);text-wrap:pretty}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<img id="foto" src="44493c6a.webp" alt="Jardín serrano a pleno sol: árbol de Navidad natural decorado, lavandas, regalos y una jarra de agua con limón sobre la mesa">
+<canvas id="agua" aria-hidden="true"></canvas><div id="mesa"></div>
+<div id="tapa"><img id="logo" src="ac38e5c8.png" alt="Accion-AR, Cooperativa de Servicios Públicos Ltda."><span id="nombre"></span></div>
+<main><section id="saludo" class="txt"><h1>Feliz Navidad y&nbsp;muy&nbsp;buen&nbsp;2027</h1><p id="para"></p>
+<p>Gracias por acompañar a la cooperativa durante este año.</p>
+<p>Que esta Navidad los encuentre en familia y que 2027 nos traiga salud, trabajo y buenas noticias.</p></section>
+<div id="firma" class="txt"><img src="ac38e5c8.png" alt="Accion-AR, Cooperativa de Servicios Públicos Ltda."></div></main>
+<button id="abrir">Tocá el agua</button><button id="cerrar" class="txt">Volver al agua</button>
+<img id="texagua" src="f7b022ed.webp" alt="" hidden>
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches,B=document.body;
+function guest(){let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
+  if(!h)return '';const m=/^p-((?:[0-9a-f]{2})+)$/.exec(h);
+  if(m)try{return new TextDecoder().decode(Uint8Array.from(m[1].match(/../g),x=>parseInt(x,16))).slice(0,60)}catch(e){return ''}
+  return h.split('-').filter(Boolean).map(w=>w[0].toUpperCase()+w.slice(1)).join(' ').slice(0,60)}
+let name='';function names(){name=guest();$('nombre').textContent=name?'Para '+name:'';$('para').textContent=name?name+',':'¡Felices Fiestas!'}names();
+
+let open=false,clock=0,tOpen=-99,ox=0,oy=0,nextDrop=.6,halt=false,W=0,H=0;const drops=[];
+const cv=$('agua'),gl=still?null:(cv.getContext('webgl2',{alpha:false,preserveDrawingBuffer:true})||cv.getContext('webgl',{alpha:false,preserveDrawingBuffer:true}));
+function toggle(v,x,y){open=v;B.classList.toggle('open',v);ox=x??innerWidth/2;oy=y??innerHeight*.42;if(v)tOpen=clock;else{tOpen=-99;drops.length=0;nextDrop=clock+.4}}
+$('abrir').onclick=()=>toggle(true);$('cerrar').onclick=()=>toggle(false);
+cv.onclick=e=>{if(!open)toggle(true,e.clientX,e.clientY);else if(clock-tOpen>6)toggle(false)};
+if(!gl)B.classList.add('plano'),$('foto').onclick=()=>toggle(!open);
+
+const FS=`precision highp float;
+uniform vec2 R;uniform float D,t,to,wide;uniform vec2 O;uniform vec4 G,Q;uniform vec3 P[4];uniform sampler2D A,J,L;
+/* anillo de ondas: detras del frente queda un tren que se va calmando */
+vec2 ring(vec2 p,vec2 c,float age,float v,float len,float amp,float calm){if(age<0.)return vec2(0.);vec2 q=p-c;float d=length(q)+.001,b=v*age-d;
+  float e=b>0.?exp(-b/(len*3.2)):exp(-b*b/(len*len*.12));return q/d*cos(b*6.283/len)*e*amp*exp(-age*calm)/(1.+d*.0028);}
+float hash(float n){return fract(sin(n*91.7)*43758.5);}
+void main(){vec2 p=vec2(gl_FragCoord.x,R.y*D-gl_FragCoord.y)/D;vec2 n=vec2(0.);
+  for(int i=0;i<4;i++)n+=ring(p,P[i].xy,t-P[i].z,120.,34.,1.,.62);
+  float age=t-to,m=0.,rim=0.;
+  if(age>=0.){n+=ring(p,O,age,330.,64.,1.7,.42);n+=ring(p,O,age-.28,300.,46.,1.2,.5);
+    float d=length(p-O),u=clamp(age/3.3,0.,1.),far=length(R)*1.12,a=atan(p.y-O.y,p.x-O.x);
+    float r=far*u*u*(1.6-.6*u)+7.*sin(a*5.+t*1.3)*u+5.*sin(a*9.-t*2.1)*u;m=1.-smoothstep(r-26.,r+3.,d);if(age>3.4)m=1.;
+    float z=(d-r+10.)/16.;rim=exp(-z*z)*step(age,3.6)*min(1.,age*3.);n+=normalize(p-O+.01)*rim*1.5;}
+  vec2 w=vec2(sin(p.y*.021+t*.9)+sin((p.x+p.y)*.013-t*.7),cos(p.x*.019+t*.8)+sin((p.x-p.y)*.016+t*.6));
+  float k=max(R.x/989.,R.y/1756.);vec2 wu=(p-R*.5+n*9.+w*3.2)/(vec2(989.,1756.)*k)+.5;
+  vec3 c=texture2D(A,wu).rgb;
+  vec4 l=texture2D(L,(p+n*7.+w*1.1-Q.xy)/Q.zw);vec2 lu=(p+n*7.+w*1.1-Q.xy)/Q.zw;if(lu.x<0.||lu.y<0.||lu.x>1.||lu.y>1.)l=vec4(0.);
+  c=c*(1.-l.a*.93)+l.rgb*.93;
+  float s=dot(n,normalize(vec2(-.6,-.8)));c+=vec3(1.)*pow(max(s,0.),2.)*.42-vec3(.30,.16,.07)*max(-s,0.)*.5;
+  if(m>0.){vec2 g=(p-G.xy)/G.zw,q=g*vec2(1165.,3062.);
+    float tree=smoothstep(330.,470.,q.x)*(1.-smoothstep(780.,900.,q.x))*smoothstep(1480.,1600.,q.y)*(1.-smoothstep(1900.,2300.,q.y));
+    float flo=(1.-smoothstep(230.,330.,q.x)+smoothstep(890.,1000.,q.x))*smoothstep(1990.,2060.,q.y)*(1.-smoothstep(2330.,2420.,q.y));
+    float br=sin(t*1.1+q.y*.006)*.6+sin(t*2.3+q.x*.013+q.y*.01)*.4;
+    vec2 off=vec2(br*(tree*3.2+flo*4.5),0.)+n*13./G.z*1165.*.55;vec3 j=texture2D(J,clamp((q+off)/vec2(1165.,3062.),.001,.999)).rgb;
+    if(wide>.5){j=mix(j,vec3(.985,.995,1.),smoothstep(.72,1.,g.x));if(g.x>1.)j=vec3(.985,.995,1.);}
+    j+=vec3(1.)*pow(max(s,0.),2.)*.3-vec3(.2,.1,.05)*max(-s,0.)*.35;c=mix(c,j,m);}
+  c+=vec3(.85,.96,1.)*rim*.16;gl_FragColor=vec4(c,1.);}`;
+let U={},prog;
+if(gl){const sh=(k,s)=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o};
+  prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(prog);gl.useProgram(prog);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const a=gl.getAttribLocation(prog,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+  for(const k of['R','D','t','to','wide','O','G','Q','P','A','J','L'])U[k]=gl.getUniformLocation(prog,k)}
+function tex(i,src,pre){gl.activeTexture(gl.TEXTURE0+i);const o=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,o);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,!!pre);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,src);
+  for(const[k,v]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,k,v);return o}
+let lt=null,box=[0,0,1,1];
+/* el logo y el nombre se dibujan "bajo el agua" */
+async function sign(){try{await document.fonts.load('700 40px Lexend')}catch(e){}const im=$('logo'),lw=Math.min(innerWidth*.74,440),lh=lw*im.naturalHeight/im.naturalWidth,x=document.createElement('canvas'),g=x.getContext('2d'),q=2,w=lw+60,h=lh+110;x.width=w*q;x.height=h*q;g.scale(q,q);
+  g.shadowColor='#fff';g.shadowBlur=22*q/2;g.drawImage(im,30,30,lw,lh);g.drawImage(im,30,30,lw,lh);g.shadowBlur=14;
+  if(name){g.fillStyle='#2f3133';g.font=`700 ${Math.max(20,Math.min(28,innerWidth*.054))}px Lexend, sans-serif`;g.textAlign='center';for(let i=0;i<2;i++)g.fillText('Para '+name,w/2,lh+76,w-20)}
+  if(lt)gl.deleteTexture(lt);lt=tex(2,x,true);box=[(innerWidth-w)/2,innerHeight*.4-lh/2-30,w,h]}
+let D=1,cap=2;function size(){W=innerWidth;H=innerHeight;D=Math.min(devicePixelRatio||1,cap);cv.width=W*D;cv.height=H*D;gl.viewport(0,0,cv.width,cv.height)}
+function frame(dt){clock+=dt;if(!gl)return;
+  if(!open&&clock>nextDrop){drops.push([W*(.2+Math.random()*.6),H*(.16+Math.random()*.5),clock]);if(drops.length>4)drops.shift();nextDrop=clock+2.2+Math.random()*1.6}
+  const f=$('foto').getBoundingClientRect(),P=new Float32Array(12).fill(1e6);drops.forEach((d,i)=>P.set(d,i*3));
+  gl.uniform2f(U.R,W,H);gl.uniform1f(U.D,D);gl.uniform1f(U.t,clock);gl.uniform1f(U.to,open?tOpen:1e6);gl.uniform1f(U.wide,W>=H?1:0);gl.uniform2f(U.O,ox,oy);gl.uniform4f(U.G,f.left,f.top,f.width,f.height);gl.uniform4f(U.Q,...box);gl.uniform3fv(U.P,P);gl.drawArrays(gl.TRIANGLES,0,3)}
+let last=0,avg=.016,seen=0;function loop(t){if(halt)return;const dt=Math.min(.05,(t-last)/1000||0);last=t;frame(dt);avg=avg*.95+dt*.05;if(++seen>80&&avg>.028&&cap>1){cap=cap>1.3?1.3:1;seen=0;size()}requestAnimationFrame(loop)}
+addEventListener('hashchange',()=>{names();if(gl)sign()});
+(async()=>{await Promise.all([$('foto'),$('texagua'),$('logo')].map(i=>i.decode().catch(()=>{})));if(gl){tex(0,$('texagua'));tex(1,$('foto'));await sign();gl.uniform1i(U.A,0);gl.uniform1i(U.J,1);gl.uniform1i(U.L,2);size();addEventListener('resize',()=>{size();sign()});requestAnimationFrame(loop)}
+  self.__m={stop(){halt=true},frame,toggle}})();
+}
+</script></body></html>
